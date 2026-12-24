@@ -1,8 +1,9 @@
 {
   "updated": "2026-12-24",
-  "note": "影阁 App 的源清单 + 接口域名池。sources 只保留自建蓝光一条；bases 是橘汁接口域名池，站方换域名时只改这里，已装好的 App 下次启动自动跟上，不用重新出包。kind 可选 cms / juice / bili。",
+  "note": "影阁 App 的源清单 + 接口域名池。bases 是橘汁接口域名池，站方换域名时只改这里，已装好的 App 下次启动自动跟上，不用重新出包。kind 可选 cms / juice / bili / web（web = 直读网页的模板站）。",
   "sources": [
-    { "name": "自建蓝光", "api": "juice://pylg", "kind": "juice" }
+    { "name": "自建蓝光", "api": "juice://pylg", "kind": "juice" },
+    { "name": "大米星球", "api": "https://dmxq.fun", "kind": "web" }
   ],
   "bases": [
     "http://juziappcc.hzhcbkj.cn",
