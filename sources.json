@@ -1,7 +1,12 @@
 {
   "updated": "2026-12-24",
-  "note": "影阁 App 的源清单。只保留自建蓝光一条，采集站（360/光速/金鹰/虎牙/魔都/非凡/豪华/哔哩哔哩）已全部移除。改这里 → 已装好的 App 下次启动自动同步，不用重新出包。kind 可选 cms / juice / bili。",
+  "note": "影阁 App 的源清单 + 接口域名池。sources 只保留自建蓝光一条；bases 是橘汁接口域名池，站方换域名时只改这里，已装好的 App 下次启动自动跟上，不用重新出包。kind 可选 cms / juice / bili。",
   "sources": [
     { "name": "自建蓝光", "api": "juice://pylg", "kind": "juice" }
+  ],
+  "bases": [
+    "http://juziappcc.hzhcbkj.cn",
+    "http://vip1.hzhcbkj.cn",
+    "http://bdbjs.hzhcbkj.cn"
   ]
 }
