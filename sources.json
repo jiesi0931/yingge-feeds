@@ -1,15 +1,7 @@
 {
   "updated": "2026-12-24",
-  "note": "影阁 App 的源清单。改这里 → 已装好的 App 下次启动自动同步，不用重新出包。kind 可选 cms / juice / bili。",
+  "note": "影阁 App 的源清单。只保留自建蓝光一条，采集站（360/光速/金鹰/虎牙/魔都/非凡/豪华/哔哩哔哩）已全部移除。改这里 → 已装好的 App 下次启动自动同步，不用重新出包。kind 可选 cms / juice / bili。",
   "sources": [
-    { "name": "自建蓝光", "api": "juice://pylg", "kind": "juice" },
-    { "name": "360资源",  "api": "https://360zy.com/api.php/provide/vod", "kind": "cms" },
-    { "name": "光速资源", "api": "https://api.guangsuapi.com/api.php/provide/vod", "kind": "cms" },
-    { "name": "金鹰资源", "api": "https://jyzyapi.com/api.php/provide/vod", "kind": "cms" },
-    { "name": "虎牙资源", "api": "https://www.huyaapi.com/api.php/provide/vod", "kind": "cms" },
-    { "name": "魔都资源", "api": "https://www.mdzyapi.com/api.php/provide/vod", "kind": "cms" },
-    { "name": "非凡资源", "api": "https://api.ffzyapi.com/api.php/provide/vod", "kind": "cms" },
-    { "name": "豪华资源", "api": "https://hhzyapi.com/api.php/provide/vod", "kind": "cms" },
-    { "name": "哔哩哔哩", "api": "bili://bili", "kind": "bili" }
+    { "name": "自建蓝光", "api": "juice://pylg", "kind": "juice" }
   ]
 }
